@@ -8,6 +8,7 @@
 **Guides**
 
 *   [Task guide](Task-guide)
+*   [Setting up tagged URL lists](Setting-up-tagged-URL-lists)
 
 **Troubleshooting**
 
